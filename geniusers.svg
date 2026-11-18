@@ -34,23 +34,16 @@
   <text x="40" y="315" class="label">Location:</text>
   <text x="200" y="315" class="value">Russia, Moscow</text>
 
-  <text x="40" y="345" class="label">Focus:</text>
-  <text x="200" y="345" class="value">React &amp; Modern Web</text>
-
   <line x1="40" y1="370" x2="960" y2="370" class="line"/>
 
   <text x="40" y="405" class="label">Languages:</text>
   <text x="200" y="405" class="value">JavaScript, HTML, CSS</text>
 
-  <text x="40" y="435" class="label">Frameworks:</text>
-  <text x="200" y="435" class="value">React</text>
-
   <text x="40" y="465" class="label">Tools:</text>
   <text x="200" y="465" class="value">Git, GitHub, VS Code</text>
 
   <line x1="40" y1="490" x2="960" y2="490" class="line"/>
-
-  <text x="40" y="525" class="value">Building React apps</text>
+  
   <text x="40" y="555" class="label">• Improving frontend architecture</text>
   <text x="40" y="585" class="label">• Writing cleaner and more scalable code</text>
   <text x="40" y="615" class="label">• Growing my English for international work</text>
